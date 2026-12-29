@@ -1,4 +1,4 @@
-<img src="./banner.svg" alt="Hajnalka Maró, Frontend Developer. TypeScript, React, Next.js, Tailwind CSS, Sanity CMS, Framer Motion" width="100%">
+<img src="./banner.svg" alt="Hajnalka Maró, Frontend Developer. TypeScript, React, Next.js, Tailwind CSS, Redux, Zustand" width="100%">
 
 ### Hi, I'm Hajni 👋
 
@@ -26,7 +26,7 @@ The websites below are demo projects I built under the DevDuo name, using AI too
 
 ### Tools I work with
 
-- **Frontend:** TypeScript, React, Next.js, Tailwind CSS, Framer Motion
-- **Content and forms:** Sanity CMS, React Hook Form, Zod, Resend
+- **Frontend:** TypeScript, React, Next.js, Tailwind CSS, Redux, Zustand
+- **Forms and email:** React Hook Form, Zod, Resend
 - **Also used:** Vue, C# / WPF, PHP / Laravel, Jest
 - **Workflow:** Git, Vercel, Figma, VS Code, Claude
